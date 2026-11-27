@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173f35">
+  <meta name="description" content="Fast, public emergency food and shelter resources in the Diocese of Harrisburg area.">
+  <title>St. Martin’s Lantern | Harrisburg Emergency Aid</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="St. Martin's Lantern home">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span><strong>St. Martin’s Lantern</strong><small>DIOCESE OF HARRISBURG</small></span>
+    </a>
+    <a class="call-link" href="tel:211">Need help? <strong>Call 211</strong></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <p class="eyebrow">EMERGENCY MERCY DIRECTORY</p>
+        <h1>Find help <em>now.</em></h1>
+        <p class="intro">Food, shelter, and parish aid near Harrisburg. Resources change; always call before traveling.</p>
+
+        <div class="search-row">
+          <label class="address-search">
+            <span aria-hidden="true">⌖</span>
+            <input id="addressInput" type="text" autocomplete="postal-code" placeholder="Enter address or ZIP code">
+          </label>
+          <button id="locationButton" class="location-button" type="button"><span aria-hidden="true">◎</span> Use my location</button>
+        </div>
+
+        <div class="quick-filters" aria-label="Resource filters">
+          <button class="filter active" data-filter="all" type="button">All aid</button>
+          <button class="filter" data-filter="meal" type="button">Hot meal</button>
+          <button class="filter" data-filter="shelter" type="button">Overnight shelter</button>
+          <button class="filter" data-filter="pantry" type="button">Food pantry</button>
+          <button class="filter" data-filter="clothing" type="button">Clothing</button>
+          <button class="filter" data-filter="financial" type="button">Rent / utilities</button>
+          <button class="filter" data-filter="hotline" type="button">24/7 hotline</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="results-section">
+      <div class="results-heading">
+        <div><p class="eyebrow dark">NEAR HARRISBURG</p><h2 id="resultsTitle">Immediate resources</h2></div>
+        <div class="live-status"><span></span><b id="resultCount">6 places</b></div>
+      </div>
+
+      <div id="resourceGrid" class="resource-grid" aria-live="polite"></div>
+
+      <aside class="safety-note">
+        <strong>Before you go</strong>
+        <p>Hours and bed availability can change without notice. Call the provider, and ask about ID, family or gender rules, pets, sobriety, and today’s intake cutoff.</p>
+      </aside>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <footer>
+    <p><strong>In immediate danger, call 911.</strong></p>
+    <p>For county referrals, dial <a href="tel:211">2-1-1</a>. This is a public directory; listings should be reverified with the provider.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
